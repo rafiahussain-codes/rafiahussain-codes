@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,100:56CCF2&height=200&section=header&text=Rafia%20Hussain&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Analyst%20%7C%20Power%20BI%20%7C%20Python&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://vercel.app" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Turning+raw+data+into+business+insights+%F0%9F%93%88;Power+BI+%7C+Python+%7C+SQL+%7C+DAX;Building+dashboards+that+tell+a+story;Always+learning%2C+always+leveling+up+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://demolab.com" alt="Typing SVG" />
 
-<img src="https://komarev.com/ghpvc/?username=rafiahussain-codes&label=Profile%20Views&color=2F80ED&style=flat" alt="profile views" />
-<img src="https://img.shields.io/github/followers/rafiahussain-codes?label=Followers&style=flat&color=2F80ED" alt="followers" />
-<img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat" alt="status" />
+<p align="center">
+<img src="https://komarev.com" alt="profile views" />
+<img src="https://shields.io" alt="followers" />
+<img src="https://shields.io" alt="status" />
+</p>
 
 </div>
 
@@ -15,121 +17,55 @@
 ### 👩‍💻 About Me
 
 ```python
-class DataAnalyst:
+class DataAnalystAI:
     def __init__(self):
         self.name = "Rafia Hussain"
         self.role = "Data Analyst | BS CS Student"
         self.location = "Pakistan"
-        self.tools = ["Power BI", "Python", "SQL", "DAX"]
-        self.currently_learning = ["Advanced DAX", "Data Storytelling", "Machine Learning"]
+        self.currently_learning = [
+            "AI Engineering Solutions", 
+            "LLM Integration & Prompting", 
+            "Advanced DAX & Data Storytelling"
+        ]
 
     def say_hi(self):
-        print("Thanks for stopping by my profile! 🚀")
+        print("Bridging the gap between Data Intelligence and AI Solutions! 🚀")
 
-me = DataAnalyst()
-me.say_hi()
+me = DataAnalystAI()
+me.me = me.say_hi()
 ```
 
-<details>
-<summary>🔎 <b>A bit more about me (click to expand)</b></summary>
 <br/>
 
-- 🔭 I'm currently building end-to-end analytics projects — from raw data to interactive dashboards
-- 🌱 Currently sharpening skills in **Power BI, Python (Pandas/NumPy), SQL, and DAX**
-- 💡 I love turning messy, real-world data into clean, decision-ready insights
-- 📫 Open to **Data Analyst internships/roles** — let's connect!
-- ⚡ Fun fact: I'd rather debug a DAX formula for 3 hours than give up on a clean dashboard
-
-</details>
+* 📈 **Data Intelligence:** I transform raw, chaotic datasets into crisp, interactive business intelligence dashboards.
+* 🤖 **AI Engineering Focus:** Actively exploring how to integrate intelligent AI solutions, automated workflows, and language models into traditional analytical systems.
+* ⚡ **Problem Solver:** Whether it is refactoring a messy SQL join, optimization of a DAX measure, or tweaking an AI pipeline—I love staying until the dashboard is perfect.
+* 💼 **Opportunities:** Actively seeking **Data Analyst / AI Associate internships** and roles to tackle challenging real-world problems.
 
 ---
 
+### 🛠️ Tech Stack & Toolbox
 
-### 📌 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🧑‍💼 <a href="https://github.com/rafiahussain-codes/HR-Attrition-Intelligence">HR Attrition Intelligence</a></h4>
-      Analysis of employee attrition patterns to help HR teams reduce turnover.<br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <br/><br/>
-      <img src="https://img.shields.io/github/stars/rafiahussain-codes/HR-Attrition-Intelligence?style=flat-square&color=F2C811" />
-      <img src="https://img.shields.io/github/last-commit/rafiahussain-codes/HR-Attrition-Intelligence?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>🛒 <a href="https://github.com/rafiahussain-codes/PakCommerce-Executive-Dashboard">PakCommerce Executive Dashboard</a></h4>
-      Pakistan e-commerce sales analysis built for executive decision-making.<br/><br/>
-      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-      <br/><br/>
-      <img src="https://img.shields.io/github/stars/rafiahussain-codes/PakCommerce-Executive-Dashboard?style=flat-square&color=F2C811" />
-      <img src="https://img.shields.io/github/last-commit/rafiahussain-codes/PakCommerce-Executive-Dashboard?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📦 <a href="https://github.com/rafiahussain-codes/Olist-ecommerce-performance-dashboard">Olist E-commerce Performance Dashboard</a></h4>
-      Interactive dashboard analyzing 99K+ orders — customer behavior, product performance, revenue trends, payment methods & delivery KPIs.<br/><br/>
-      <img src="https://img.shields.io/badge/Power%20Query-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-      <img src="https://img.shields.io/badge/DAX-217346?style=flat-square" />
-      <br/><br/>
-      <img src="https://img.shields.io/github/stars/rafiahussain-codes/Olist-ecommerce-performance-dashboard?style=flat-square&color=F2C811" />
-      <img src="https://img.shields.io/github/last-commit/rafiahussain-codes/Olist-ecommerce-performance-dashboard?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>📉 <a href="https://github.com/rafiahussain-codes/SaaS-Customer-Churn-Dashboard">SaaS Customer Churn Dashboard</a></h4>
-      End-to-end analysis of behavioral & support signals predicting churn and priority customer segments.<br/><br/>
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-      <br/><br/>
-      <img src="https://img.shields.io/github/stars/rafiahussain-codes/SaaS-Customer-Churn-Dashboard?style=flat-square&color=F2C811" />
-      <img src="https://img.shields.io/github/last-commit/rafiahussain-codes/SaaS-Customer-Churn-Dashboard?style=flat-square" />
-    </td>
-  </tr>
-</table>
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **Data Analysis & Scripting** | ![Python](https://shields.io) ![Pandas](https://shields.io) ![NumPy](https://shields.io) |
+| **Business Intelligence** | ![Power BI](https://shields.io) ![DAX](https://shields.io) ![Excel](https://shields.io) |
+| **Database & Version Control** | ![SQL](https://shields.io) ![Git](https://shields.io) ![GitHub](https://shields.io) |
+| **Next-Gen Skills (Learning)** | ![AI Solutions](https://shields.io) ![LLMs](https://shields.io) |
 
 ---
 
-### 📈 GitHub Stats
+### 🤝 Let's Connect & Collaborate
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rafiahussain-codes&show_icons=true&theme=default&count_private=true&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafiahussain-codes&layout=compact&theme=default&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rafiahussain-codes&theme=default&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rafiahussain-codes&theme=minimal&hide_border=true" width="90%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rafiahussain-codes&theme=flat&no-frame=true&row=1&column=6" />
-</p>
-
-<!--
-🐍 Contribution Snake (optional, animated):
-1. In your rafiahussain-codes/rafiahussain-codes repo, go to Settings > Actions > enable Actions
-2. Add a workflow file using "Platane/snk" action (search "github-contribution-grid-snake" on GitHub)
-3. It generates an animated snake eating your contribution graph — looks great right below GitHub Stats
--->
-
----
-
-### 🤝 Let's Connect
+If you are looking for an ambitious analyst ready to integrate smart AI workflows into your business pipelines, let's chat!
 
 <p align="left">
-  <a href="mailto:rafiahussain217@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/rafia-hussain-a79b692a3/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:rafiahussain217@gmail.com"><img src="https://shields.io" /></a>
+  <a href="https://linkedin.com"><img src="https://shields.io" /></a>
 </p>
 
+<br/>
+
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:56CCF2,100:2F80ED&height=100&section=footer" width="100%"/>
-
-<i>⭐️ Feel free to explore my repos — and don't forget to star the ones you like!</i>
-
+<img src="https://vercel.app" width="100%"/>
 </div>
