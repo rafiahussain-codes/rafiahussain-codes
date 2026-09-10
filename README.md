@@ -1,5 +1,6 @@
 <div align="center">
 
+<!-- Match with profile aesthetic: Elegant Purple & Deep Blue Gradient -->
 <img src="https://vercel.app" width="100%"/>
 
 <img src="https://demolab.com" alt="Typing SVG" />
@@ -32,7 +33,7 @@ class DataAnalystAI:
         print("Bridging the gap between Data Intelligence and AI Solutions! 🚀")
 
 me = DataAnalystAI()
-me.me = me.say_hi()
+me.say_hi()
 ```
 
 <br/>
