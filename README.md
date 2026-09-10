@@ -1,14 +1,16 @@
 <div align="center">
 
-<!-- Match with profile aesthetic: Elegant Purple & Deep Blue Gradient -->
+<!-- Modern Waving Header -->
 <img src="https://vercel.app" width="100%"/>
 
+<!-- Typing Intro Animation -->
 <img src="https://demolab.com" alt="Typing SVG" />
 
+<!-- Profile Metrics & Status Badges -->
 <p align="center">
-<img src="https://komarev.com" alt="profile views" />
-<img src="https://shields.io" alt="followers" />
-<img src="https://shields.io" alt="status" />
+  <img src="https://komarev.com" alt="profile views" />
+  <img src="https://shields.io" alt="followers" />
+  <img src="https://shields.io" alt="status" />
 </p>
 
 </div>
@@ -47,12 +49,14 @@ me.say_hi()
 
 ### 🛠️ Tech Stack & Toolbox
 
-| Category | Tools & Technologies |
-| :--- | :--- |
-| **Data Analysis & Scripting** | ![Python](https://shields.io) ![Pandas](https://shields.io) ![NumPy](https://shields.io) |
-| **Business Intelligence** | ![Power BI](https://shields.io) ![DAX](https://shields.io) ![Excel](https://shields.io) |
-| **Database & Version Control** | ![SQL](https://shields.io) ![Git](https://shields.io) ![GitHub](https://shields.io) |
-| **Next-Gen Skills (Learning)** | ![AI Solutions](https://shields.io) ![LLMs](https://shields.io) |
+#### 📊 Data Analysis & BI
+<img src="https://shields.io" alt="Python" /> <img src="https://shields.io" alt="Pandas" /> <img src="https://shields.io" alt="NumPy" /> <img src="https://shields.io" alt="Power BI" /> <img src="https://shields.io" alt="Excel" />
+
+#### 🗄️ Database & Version Control
+<img src="https://shields.io" alt="SQL" /> <img src="https://shields.io" alt="Git" /> <img src="https://shields.io" alt="GitHub" />
+
+#### 🧠 Next-Gen Skills (Learning)
+<img src="https://shields.io" alt="AI Solutions" /> <img src="https://shields.io" alt="LLMs" />
 
 ---
 
