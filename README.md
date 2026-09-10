@@ -1,135 +1,119 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,100:56CCF2&height=200&section=header&text=Rafia%20Hussain&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Analyst%20%7C%20Power%20BI%20%7C%20Python&descAlignY=55&descSize=18" width="100%"/>
+# Rafia Hussain
+### Data Analyst — E-commerce & SaaS Analytics
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Turning+raw+data+into+business+insights+%F0%9F%93%88;Power+BI+%7C+Python+%7C+SQL+%7C+DAX;Building+dashboards+that+tell+a+story;Always+learning%2C+always+leveling+up+%F0%9F%9A%80" alt="Typing SVG" />
-
-<img src="https://komarev.com/ghpvc/?username=rafiahussain-codes&label=Profile%20Views&color=2F80ED&style=flat" alt="profile views" />
-<img src="https://img.shields.io/github/followers/rafiahussain-codes?label=Followers&style=flat&color=2F80ED" alt="followers" />
-<img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat" alt="status" />
+I turn raw sales, funnel, and customer data into decisions businesses can act on.
 
 </div>
 
 ---
 
-### 👩‍💻 About Me
+## About
 
-```python
-class DataAnalyst:
-    def __init__(self):
-        self.name = "Rafia Hussain"
-        self.role = "Data Analyst | BS CS Student"
-        self.location = "Pakistan"
-        self.tools = ["Power BI", "Python", "SQL", "DAX"]
-        self.currently_learning = ["Advanced DAX", "Data Storytelling", "Machine Learning"]
+I'm a Data Analyst focused on e-commerce and SaaS businesses. I work across the full pipeline — cleaning and querying data, analyzing customer and revenue behavior, and building Power BI dashboards that decision-makers actually use. My goal isn't to show that I know tools; it's to find the specific thing costing a business money and show them what to do about it.
 
-    def say_hi(self):
-        print("Thanks for stopping by my profile! 🚀")
-
-me = DataAnalyst()
-me.say_hi()
-```
-
-<details>
-<summary>🔎 <b>A bit more about me (click to expand)</b></summary>
-<br/>
-
-- 🔭 I'm currently building end-to-end analytics projects — from raw data to interactive dashboards
-- 🌱 Currently sharpening skills in **Power BI, Python (Pandas/NumPy), SQL, and DAX**
-- 💡 I love turning messy, real-world data into clean, decision-ready insights
-- 📫 Open to **Data Analyst internships/roles** — let's connect!
-- ⚡ Fun fact: I'd rather debug a DAX formula for 3 hours than give up on a clean dashboard
-
-</details>
+Currently a BS Computer Science student, building toward working directly with e-commerce and SaaS clients on real analytics problems.
 
 ---
 
+## What I Do
 
-### 📌 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🧑‍💼 <a href="https://github.com/rafiahussain-codes/HR-Attrition-Intelligence">HR Attrition Intelligence</a></h4>
-      Analysis of employee attrition patterns to help HR teams reduce turnover.<br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <br/><br/>
-      <img src="https://img.shields.io/github/stars/rafiahussain-codes/HR-Attrition-Intelligence?style=flat-square&color=F2C811" />
-      <img src="https://img.shields.io/github/last-commit/rafiahussain-codes/HR-Attrition-Intelligence?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>🛒 <a href="https://github.com/rafiahussain-codes/PakCommerce-Executive-Dashboard">PakCommerce Executive Dashboard</a></h4>
-      Pakistan e-commerce sales analysis built for executive decision-making.<br/><br/>
-      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-      <br/><br/>
-      <img src="https://img.shields.io/github/stars/rafiahussain-codes/PakCommerce-Executive-Dashboard?style=flat-square&color=F2C811" />
-      <img src="https://img.shields.io/github/last-commit/rafiahussain-codes/PakCommerce-Executive-Dashboard?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📦 <a href="https://github.com/rafiahussain-codes/Olist-ecommerce-performance-dashboard">Olist E-commerce Performance Dashboard</a></h4>
-      Interactive dashboard analyzing 99K+ orders — customer behavior, product performance, revenue trends, payment methods & delivery KPIs.<br/><br/>
-      <img src="https://img.shields.io/badge/Power%20Query-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-      <img src="https://img.shields.io/badge/DAX-217346?style=flat-square" />
-      <br/><br/>
-      <img src="https://img.shields.io/github/stars/rafiahussain-codes/Olist-ecommerce-performance-dashboard?style=flat-square&color=F2C811" />
-      <img src="https://img.shields.io/github/last-commit/rafiahussain-codes/Olist-ecommerce-performance-dashboard?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>📉 <a href="https://github.com/rafiahussain-codes/SaaS-Customer-Churn-Dashboard">SaaS Customer Churn Dashboard</a></h4>
-      End-to-end analysis of behavioral & support signals predicting churn and priority customer segments.<br/><br/>
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-      <br/><br/>
-      <img src="https://img.shields.io/github/stars/rafiahussain-codes/SaaS-Customer-Churn-Dashboard?style=flat-square&color=F2C811" />
-      <img src="https://img.shields.io/github/last-commit/rafiahussain-codes/SaaS-Customer-Churn-Dashboard?style=flat-square" />
-    </td>
-  </tr>
-</table>
+- **Funnel & Conversion Analysis** — find where customers drop off and why (device, channel, new vs. returning)
+- **Revenue & Sales Analytics** — track performance by category, channel, and customer segment
+- **Customer Behavior Analysis** — new vs. returning value, retention patterns, purchase behavior
+- **Marketing Channel Performance** — revenue-per-spend and efficiency across acquisition channels
+- **Dashboard Development** — client-facing Power BI reports built for decisions, not decoration
 
 ---
 
-### 📈 GitHub Stats
+## Tech Stack
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rafiahussain-codes&show_icons=true&theme=default&count_private=true&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafiahussain-codes&layout=compact&theme=default&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rafiahussain-codes&theme=default&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rafiahussain-codes&theme=minimal&hide_border=true" width="90%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rafiahussain-codes&theme=flat&no-frame=true&row=1&column=6" />
-</p>
-
-<!--
-🐍 Contribution Snake (optional, animated):
-1. In your rafiahussain-codes/rafiahussain-codes repo, go to Settings > Actions > enable Actions
-2. Add a workflow file using "Platane/snk" action (search "github-contribution-grid-snake" on GitHub)
-3. It generates an animated snake eating your contribution graph — looks great right below GitHub Stats
--->
+| Category | Tools |
+|---|---|
+| **Analytics** | Funnel analysis, cohort/segment analysis, conversion & revenue metrics |
+| **Programming** | Python (Pandas, NumPy) |
+| **BI & Visualization** | Power BI, DAX, Power Query, Excel |
+| **Databases** | SQL, MySQL |
+| **Machine Learning / AI** | *In progress — see below* |
 
 ---
 
-### 🤝 Let's Connect
+## Featured Projects
 
-<p align="left">
-  <a href="mailto:rafiahussain217@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/rafia-hussain-a79b692a3/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
+### 🛒 Shopify E-commerce Growth Analytics
+**Business problem:** A Shopify store needed to understand why overall conversion was underperforming and where marketing spend was working — or wasn't.
+
+**What I built:** Full funnel analysis (session → cart → checkout → purchase) across new and returning customers and devices, plus a 3-page executive Power BI report — Revenue & Customer Overview, Customer & Funnel Performance, and Product & Marketing Performance.
+
+**Key findings:**
+- New customer conversion sat at **~9.3%** vs. **~33%** for returning customers — a strong case for retention investment
+- **Mobile conversion for new customers was only ~9%**, with the sharpest drop-offs at Cart → Checkout and Checkout → Purchase, pointing to a mobile checkout experience issue
+- **TikTok returned ~16x revenue-per-spend**, ahead of Facebook (~15.5x), Instagram (~12.6x), and Paid Search (~7x) — signaling where marketing budget was most efficient
+- Accessories, Footwear, and Electronics were the top-performing categories by sales
+
+**Tech:** Python, SQL (MySQL), Power BI, DAX
+**Project:** [github.com/rafiahussain-codes/Shopify-Portfolio-Project](https://github.com/rafiahussain-codes/Shopify-Portfolio-Project)
+
+---
+
+### 📦 Olist E-commerce Performance Dashboard
+**Business problem:** Understanding what drives revenue and customer satisfaction across a large multi-category online marketplace.
+
+**What I built:** An interactive Power BI dashboard covering 99K+ orders — customer behavior, product performance, revenue trends, payment methods, and delivery KPIs.
+
+**Tech:** Power Query, DAX, Power BI
+**Project:** [github.com/rafiahussain-codes/Olist-ecommerce-performance-dashboard](https://github.com/rafiahussain-codes/Olist-ecommerce-performance-dashboard)
+
+---
+
+### 📉 SaaS Customer Churn Dashboard
+**Business problem:** Identifying which customers are at risk of churning before they leave, so retention efforts can be targeted rather than reactive.
+
+**What I built:** An end-to-end analysis of behavioral and support signals to flag churn risk and prioritize high-value customer segments.
+
+**Tech:** SQL, Python, Power BI
+**Project:** [github.com/rafiahussain-codes/SaaS-Customer-Churn-Dashboard](https://github.com/rafiahussain-codes/SaaS-Customer-Churn-Dashboard)
+
+---
+
+### 📊 PakCommerce Executive Dashboard
+**Business problem:** Giving leadership at a Pakistan-based e-commerce business a single view of sales performance for faster decision-making.
+
+**What I built:** An executive-level Power BI dashboard summarizing sales trends and performance for leadership reporting.
+
+**Tech:** Power BI
+**Project:** [github.com/rafiahussain-codes/PakCommerce-Executive-Dashboard](https://github.com/rafiahussain-codes/PakCommerce-Executive-Dashboard)
+
+---
+
+## Currently Learning
+
+Moving from descriptive analytics into predictive and automated analytics:
+- Machine learning fundamentals (scikit-learn) for churn/conversion prediction
+- AI-powered analytics automation and AI agents for reporting workflows
+- Advanced DAX and data storytelling techniques
+
+---
+
+## What I'm Looking For
+
+Open to freelance and project-based work with e-commerce and SaaS businesses that need clarity on their data — funnel performance, revenue trends, customer behavior, or channel efficiency. If you have data and questions but no time to dig through it yourself, that's where I can help.
+
+---
+
+## Let's Connect
+
+📧 **Email:** [rafiahussain217@gmail.com](mailto:rafiahussain217@gmail.com)
+💼 **LinkedIn:** [linkedin.com/in/rafia-hussain-a79b692a3](https://www.linkedin.com/in/rafia-hussain-a79b692a3/)
+🐙 **GitHub:** [github.com/rafiahussain-codes](https://github.com/rafiahussain-codes)
+🌐 **Portfolio:** *[add portfolio link]*
+
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:56CCF2,100:2F80ED&height=100&section=footer" width="100%"/>
-
-<i>⭐️ Feel free to explore my repos — and don't forget to star the ones you like!</i>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rafiahussain-codes&show_icons=true&theme=default&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rafiahussain-codes&layout=compact&theme=default&hide_border=true)
 
 </div>
